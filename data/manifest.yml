@@ -1,0 +1,7 @@
+datasets: []
+# Ví dụ một mục:
+# - file: data/processed/ten_tep.csv
+#   source: "nơi lấy"
+#   license: "CC BY 4.0"
+#   redistributable: false
+#   synthetic: false

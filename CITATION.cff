@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Nếu dùng lại mẫu này, vui lòng ghi công."
+title: "BSDS Student Project Template"
+authors:
+  - name: "fossbk-spec"
+license: [MIT, CC-BY-4.0]
+repository-code: "https://github.com/fossbk-spec/bsds-project-template"

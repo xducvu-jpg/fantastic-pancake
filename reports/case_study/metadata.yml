@@ -1,0 +1,10 @@
+slug: ""                 # chữ thường, số, gạch dưới
+chapter: 0               # 1-13
+title: ""
+clo: []
+methods: []
+difficulty: ""           # cơ bản | trung bình | nâng cao
+duration_minutes: 0
+approval:                # giảng viên điền sau khi duyệt
+  instructor: ""
+  date: ""

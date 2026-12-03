@@ -1,0 +1,13 @@
+# Thông tin dự án. Không ghi họ tên, mã số sinh viên hay email ở đây.
+title: "[ĐIỀN M1: tên đề tài]"
+milestone: M1            # mốc đang làm: M1, M2, M3, M4
+members:                 # mã nội bộ do nhóm đặt
+  - id: TV1
+    github: ""
+  - id: TV2
+    github: ""
+  - id: TV3
+    github: ""
+chapters: []             # chương giáo trình liên quan, ví dụ [3]
+data_type: ""            # synthetic | open | restricted
+sharing: private         # private | public
